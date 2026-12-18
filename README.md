@@ -57,6 +57,8 @@
   <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" />
   <img src="https://img.shields.io/badge/scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" />
   <img src="https://img.shields.io/badge/PyTorch-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+  <img src="https://img.shields.io/badge/MuJoCo-1F4E79?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/LeRobot-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" />
 </p>
 
 ### Tools
@@ -100,6 +102,21 @@
 - **대용량 데이터** · KOSPI · KOSDAQ **2,823개 종목 · 약 580만 건** 일봉을 수집 · 저장하고 FastAPI 대시보드로 조회
 - **데이터 검증** · 정합성 검사와 이상 데이터 검토 흐름, 감사 리포트로 원천 · 사용 가능 · 검토 필요 데이터를 구분
 - **정직한 검증** · 상장폐지 종목을 포함한 2016–2026 데이터로 검증하고, 거래비용 반영 후 우위가 없는 전략은 채택하지 않음
+
+### 🦾 작은 VLA 한 바퀴 — 로봇 팔 집기 학습 전 과정 (시뮬레이션)
+<p>
+  <a href="https://github.com/yeobbro/physical-ai-lab"><img src="https://img.shields.io/badge/GitHub-physical--ai--lab-181717?style=flat-square&logo=github&logoColor=white" /></a>
+  <a href="https://github.com/yeobbro/physical-ai-lab/releases/download/v1.0/mini-vla-loop.mp4"><img src="https://img.shields.io/badge/Demo-145s%20video-1F4E79?style=flat-square&logo=youtube&logoColor=white" /></a>
+  <img src="https://img.shields.io/badge/%EC%97%AD%ED%95%A0-%EA%B0%9C%EC%9D%B8%20%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8%20%C2%B7%20Claude%20Code%20%ED%99%9C%EC%9A%A9-555?style=flat-square" />
+</p>
+
+> 시연 데이터 생성 → 품질 점검 → 학습 → 평가 → 경량화를 실물 로봇 없이 노트북 한 대로 끝까지 돌리고, **무엇이 성능을 좌우하는지 숫자로 확인**한 프로젝트
+
+- **Stack** · Python · PyTorch · MuJoCo · LeRobot (ACT · SmolVLA) · pytest
+- **데이터 품질** · 영상과 관절 값만 보고 불량 시연을 가려내는 자동 검사와 검토용 웹 화면. 불량 30%가 섞인 데이터를 걸러내 같은 모델의 성공 **10/100 → 88/100**
+- **모델 비교** · 노트북 하룻밤 학습 기준 ACT 84/100, SmolVLA 44/100 (SmolVLA 학습량은 공식 권장의 약 19%)
+- **경량화** · SmolVLA를 다시 학습하지 않고 추론 설정만 바꿔 동작 묶음당 추론 **1.9배** 단축
+- **정직한 평가** · 평가 100회와 95% 신뢰구간으로 기록하고 구간이 겹치면 "차이 없음". 공개한 학습 결과물로 같은 수치가 재현되는 것까지 확인
 
 ### 🧪 React Hook Form — 오픈소스 테스트 기여 연습
 <a href="https://github.com/yeobbro/react-hook-form"><img src="https://img.shields.io/badge/GitHub-react--hook--form-181717?style=flat-square&logo=github&logoColor=white" /></a>
